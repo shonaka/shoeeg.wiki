@@ -4,7 +4,8 @@
 * http://neuroimage.usc.edu/brainstorm/Tutorials/SegBrainSuite
 3. Once loaded into BrainStorm, manually locate coordinates (Nasion, Pre-auricular points, etc)
 * http://neuroimage.usc.edu/brainstorm/CoordinateSystems
-4. Click Functional Data tab in BrainStorm
-5. Load Digitized channel locations
-6. Then click on the loaded channel locations and then right click to compute BEM head model
-7. Export the Head model to MATLAB to save
+4. Right click the subject and create BEM surfaces
+5. Click Functional Data tab in BrainStorm
+6. Load Digitized channel locations
+7. Then click on the loaded channel locations and then right click to compute BEM head model
+8. Export the Head model to MATLAB to save
