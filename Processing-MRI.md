@@ -1,4 +1,4 @@
-## Creating BEM head model for dipole fitting used later in EEGLAB
+## Creating BEM head model for BrainStorm
 1. Use SPM12 to import multiple DICOM files to make it into one NIFTI (.nii) format file.
 * http://www.fil.ion.ucl.ac.uk/spm/software/spm12/
 
@@ -17,23 +17,14 @@
 
 7. Warp the sensors to the BEM you created before by MRI registration -> Edit -> Project electrodes on surface
 
-8. Then click on the loaded channel locations and then right click to compute head model
+8. Load the processed EEG data from .set files created using EEGLAB
 
-9. Export the Head model to MATLAB to save
+9. Delete the channels automatically imported and import the original channel file
 
-## Doing source estimation in BrainStorm
-1 - 5 is the same as above.
+10. Create noise covariance matrix (compute from the recorded data)
 
-6. Load the processed EEG data from .set files created using EEGLAB
+11. Create data covariance matrix (compute from the recorded data)
 
-7. Delete the channels automatically imported and import the original channel file
+12. Compute the head model
 
-8. Warp the channels to the MRI like 7. in "Creating BEM head model for ..."
-
-9. Create noise covariance matrix (compute from the recorded data)
-
-10. Create data covariance matrix (compute from the recorded data)
-
-11. Compute the head model
-
-12. Perform source estimation
+13. Perform source estimation
