@@ -7,3 +7,7 @@ In order to solve this issue, just type "open strjoin (or whatever the function 
 ## Processed head model in fieldtrip not compatible with EEGLAB dipfit
 
 You need to assign .pos to .pnt in the mesh (or bnd) structure so that EEGLAB dipfit could read the head model you generated.
+
+## Little trick when feeding your own head model to EEGLAB dipfit
+
+Make sure to disable EEG = eeg_checkset(EEG,'chanlocs_homogeneous'); around line 100 - 105. This will replace the hdmfile to the template head model without using the individual MRI you provided.
