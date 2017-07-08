@@ -28,3 +28,16 @@
 12. Compute the head model
 
 13. Perform source estimation
+
+
+## Creating a BEM head model for EEGLAB dipfit
+
+1. The same as above, process MRI first.
+
+2. Based on the tutorial from the [fieldtrip toolbox](http://www.fieldtriptoolbox.org/tutorial/headmodel_eeg_bem) create BEM head model for each subject.
+
+3. Try using 'dipoli' or 'bemcp' as an option.
+
+4. Make sure to create a new field in 'vol.bnd' called 'vol.bnd.pnt' which is copied from 'vol.bnd.pos' in the same field. (Somehow '.pnt4' is not recognized properly when dipole fitting in the EEGLAB).
+
+5. Use class_DIPFIT.m in the preprocess folder in shoeeg library.
